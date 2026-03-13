@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS - Cyberpunk UI</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="">
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollIndicator"></div>
+    </div>
+
+    <div id="loader" class="loader-container">
+        <div class="loader-content">
+            <h1 class="glitch" data-text="NEXUS">NEXUS</h1>
+            <p class="loader-text">SYSTEM INITIALIZATION...</p>
+            <div class="loader-bar"><div class="loader-fill"></div></div>
+        </div>
+    </div>
+
+    <canvas id="particleCanvas"></canvas>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">NE<span class="text-gradient">X</span>US</span>
+            </a>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">SYS.HOME</a>
+                <a href="#features" class="nav-link">ARCH.CORE</a>
+                <a href="#components" class="nav-link">MODULES</a>
+                <a href="#stats" class="nav-link">DATA.NET</a>
+                <a href="#about" class="nav-link">INFO.SEC</a>
+            </div>
+            <div class="nav-actions">
+                <button id="themeToggle" class="btn-icon" aria-label="Toggle Theme">
+                    <i data-feather="sun" class="sun-icon"></i>
+                    <i data-feather="moon" class="moon-icon"></i>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge reveal-item">VER 2.0.4 ONLINE</div>
+            <h1 class="hero-title reveal-item">
+                ENTER THE <br>
+                <span class="text-gradient glitch-effect">CYBERNEXUS</span>
+            </h1>
+            <p class="hero-subtitle reveal-item">
+                Experience the next generation of web interfaces. Built with glassmorphism, neon outlines, and hyper-smooth micro-interactions.
+            </p>
+            <div class="hero-actions reveal-item">
+                <a href="#features" class="btn btn-primary btn-glow btn-ripple">
+                    <span>INITIATE SEQUENCE</span>
+                    <i data-feather="arrow-right"></i>
+                </a>
+                <a href="#components" class="btn btn-outline btn-ripple">
+                    <span>VIEW MODULES</span>
+                </a>
+            </div>
+        </div>
+        
+        <div class="hero-visuals">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="glow-orb orb-1"></div>
+            <div class="glow-orb orb-2"></div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="section-header reveal-item">
+            <span class="section-tag">// ARCHITECTURE</span>
+            <h2 class="section-title">SYSTEM <span class="text-gradient">FEATURES</span></h2>
+        </div>
+        
+        <div class="features-grid">
+            <div class="glass-card tilt-card reveal-item">
+                <div class="card-icon"><i data-feather="cpu"></i></div>
+                <h3>Neural Processor</h3>
+                <p>High-performance computing modules designed for extreme parallel executions in the cyber-net.</p>
+                <div class="card-glow"></div>
+            </div>
+            <div class="glass-card tilt-card reveal-item delay-1">
+                <div class="card-icon"><i data-feather="shield"></i></div>
+                <h3>Quantum Firewall</h3>
+                <p>Impenetrable defense matrix utilizing zero-trust protocols and real-time threat neutralization.</p>
+                <div class="card-glow"></div>
+            </div>
+            <div class="glass-card tilt-card reveal-item delay-2">
+                <div class="card-icon"><i data-feather="wifi"></i></div>
+                <h3>Hyper-Link Sync</h3>
+                <p>Instantaneous data syncing across global nodes via entangled sub-space frequencies.</p>
+                <div class="card-glow"></div>
+            </div>
+            <div class="glass-card tilt-card reveal-item">
+                <div class="card-icon"><i data-feather="eye"></i></div>
+                <h3>Optic Scanner</h3>
+                <p>Advanced biometric recognition algorithms for secure facility access and data decryption.</p>
+                <div class="card-glow"></div>
+            </div>
+            <div class="glass-card tilt-card reveal-item delay-1">
+                <div class="card-icon"><i data-feather="layers"></i></div>
+                <h3>Holo-Matrix Stack</h3>
+                <p>Multi-dimensional data visualization rendering for complex topographical net-mapping.</p>
+                <div class="card-glow"></div>
+            </div>
+            <div class="glass-card tilt-card reveal-item delay-2">
+                <div class="card-icon"><i data-feather="zap"></i></div>
+                <h3>Overdrive Mode</h3>
+                <p>Bypass safety limiters to achieve peak execution times at the risk of hardware degradation.</p>
+                <div class="card-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="ui-components" id="components">
+        <div class="section-header reveal-item">
+            <span class="section-tag">// MODULES</span>
+            <h2 class="section-title">INTEGRATED <span class="text-gradient">COMPONENTS</span></h2>
+        </div>
+        
+        <div class="components-layout">
+            <div class="glass-panel components-display reveal-item">
+                <div class="panel-header">
+                    <div class="dots"><span></span><span></span><span></span></div>
+                    <div class="panel-title">INTERACTIVE_TERMINAL.EXE</div>
+                </div>
+                <div class="panel-body">
+                    <div class="component-group">
+                        <h4>Security Toggles</h4>
+                        <div class="toggle-container">
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="slider"></span>
+                            </label>
+                            <span>Auto-Defense</span>
+                        </div>
+                        <div class="toggle-container">
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="slider"></span>
+                            </label>
+                            <span>Stealth Mode</span>
+                        </div>
+                    </div>
+                    
+                    <div class="component-group">
+                        <h4>Command Execution</h4>
+                        <div class="btn-group">
+                            <button class="btn btn-sm btn-primary btn-ripple">APPROVE</button>
+                            <button class="btn btn-sm btn-danger btn-ripple">DENY</button>
+                            <button class="btn btn-sm btn-ghost btn-ripple">BYPASS</button>
+                        </div>
+                    </div>
+                    
+                    <div class="component-group">
+                        <h4>Signal Intensity</h4>
+                        <div class="slider-wrapper">
+                            <input type="range" class="cyber-slider" min="0" max="100" value="75">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="glass-panel profile-card tilt-card reveal-item delay-1">
+                <div class="profile-banner"></div>
+                <div class="profile-avatar">
+                    <div class="avatar-ring"></div>
+                    <i data-feather="user"></i>
+                </div>
+                <div class="profile-info">
+                    <h3>GHOST_RUNNER</h3>
+                    <p class="role text-gradient">Class: Netrunner</p>
+                    <div class="profile-stats">
+                        <div class="stat">
+                            <span class="stat-val">Lv.99</span>
+                            <span class="stat-label">EXP</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-val">100%</span>
+                            <span class="stat-label">SYNC</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-outline btn-full btn-ripple">VIEW DOSSIER</button>
+                </div>
+                <div class="card-glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="statistics" id="stats">
+        <div class="stats-container reveal-item">
+            <div class="stat-box">
+                <div class="stat-icon"><i data-feather="activity"></i></div>
+                <h3 class="counter" data-target="99.9">0</h3><span class="unit">%</span>
+                <p>System Uptime</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-box">
+                <div class="stat-icon"><i data-feather="database"></i></div>
+                <h3 class="counter" data-target="2048">0</h3><span class="unit">TB</span>
+                <p>Data Processed</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-box">
+                <div class="stat-icon"><i data-feather="terminal"></i></div>
+                <h3 class="counter" data-target="150">0</h3><span class="unit">K+</span>
+                <p>Executions</p>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-box">
+                <div class="stat-icon"><i data-feather="users"></i></div>
+                <h3 class="counter" data-target="42">0</h3><span class="unit">M</span>
+                <p>Active Nodes</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="info" id="about">
+        <div class="info-layout">
+            <div class="info-visual reveal-item">
+                <div class="hologram-container">
+                    <div class="hologram-base"></div>
+                    <div class="hologram-cube">
+                        <div class="face front"></div>
+                        <div class="face back"></div>
+                        <div class="face right"></div>
+                        <div class="face left"></div>
+                        <div class="face top"></div>
+                        <div class="face bottom"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="info-content reveal-item delay-1">
+                <span class="section-tag">// CLASSIFIED INTEL</span>
+                <h2 class="section-title">THE <span class="text-gradient">NETWORK</span> AWAITS</h2>
+                <p class="lead">We are the architects of the new digital frontier. Building immersive experiences that transcend traditional interfaces.</p>
+                <p>By leveraging advanced glassmorphism techniques, dynamic particle rendering, and hyper-responsive grid structures, we deliver an uncompromising vision of the future web.</p>
+                <ul class="cyber-list">
+                    <li><i data-feather="check-circle"></i> Seamless Micro-Interactions</li>
+                    <li><i data-feather="check-circle"></i> Neon-infused Color Palettes</li>
+                    <li><i data-feather="check-circle"></i> Hardware-Accelerated Animations</li>
+                </ul>
+                <a href="#home" class="btn btn-primary btn-glow btn-ripple mt-4">JOIN THE GRID</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-text">NE<span class="text-gradient">X</span>US</span>
+                </a>
+                <p>Vanguard of the new digital age. Forging the tools to navigate the cyber-net with unparalleled fidelity.</p>
+            </div>
+            <div class="footer-links">
+                <h4>DATABANKS</h4>
+                <ul>
+                    <li><a href="#">Security Protocols</a></li>
+                    <li><a href="#">API Documentation</a></li>
+                    <li><a href="#">Neural Network</a></li>
+                    <li><a href="#">Node Status</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>TRANSMISSIONS</h4>
+                <ul>
+                    <li><a href="#">Comm-Link Reports</a></li>
+                    <li><a href="#">Patch Notes</a></li>
+                    <li><a href="#">Grid Events</a></li>
+                    <li><a href="#">Recruitment</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>COMM-CHANNELS</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-icon" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                    <a href="#" class="social-icon" aria-label="GitHub"><i data-feather="github"></i></a>
+                    <a href="#" class="social-icon" aria-label="Discord"><i data-feather="message-square"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NEXUS CORP. ALL RIGHTS RESERVED. // ENCRYPTED CONNECTION</p>
+        </div>
+        <div class="footer-glow"></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
